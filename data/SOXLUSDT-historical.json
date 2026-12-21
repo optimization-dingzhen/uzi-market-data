@@ -4,7 +4,7 @@
   "product": "Binance USD-M Futures",
   "source": "Binance Vision official futures UM historical Kline CSV archives",
   "source_archive_root": "https://data.binance.vision/data/futures/um",
-  "generated_at_utc": "2026-12-20T12:18:11+00:00",
+  "generated_at_utc": "2026-12-21T15:24:10+00:00",
   "is_realtime": false,
   "is_archived_lagged_ohlcv": true,
   "status": "historical_only_no_trading_signal",
@@ -13,38 +13,38 @@
       "1d": {
         "available": true,
         "interval": "1d",
-        "bars": 80,
-        "last_closed_bar_open_utc": "2026-12-19T00:00:00+00:00",
-        "last_closed_bar_end_utc": "2026-12-19T23:59:59+00:00",
-        "last_close_usdt": 44.68,
-        "last_bar_high_usdt": 46.26,
-        "last_bar_low_usdt": 44.36,
-        "ema20": 38.71145,
-        "ema50": 54.21049,
-        "rsi14": 54.04,
-        "atr14": 6.26957,
+        "bars": 81,
+        "last_closed_bar_open_utc": "2026-12-20T00:00:00+00:00",
+        "last_closed_bar_end_utc": "2026-12-20T23:59:59+00:00",
+        "last_close_usdt": 44.55,
+        "last_bar_high_usdt": 44.75,
+        "last_bar_low_usdt": 42.88,
+        "ema20": 39.2675,
+        "ema50": 53.83164,
+        "rsi14": 53.9,
+        "atr14": 5.95531,
         "recent20_high_usdt": 49.91,
         "recent20_low_usdt": 28.29,
         "trend": "mixed",
-        "age_minutes": 738.29
+        "age_minutes": 924.27
       },
       "4h": {
         "available": true,
         "interval": "4h",
-        "bars": 480,
-        "last_closed_bar_open_utc": "2026-12-19T20:00:00+00:00",
-        "last_closed_bar_end_utc": "2026-12-19T23:59:59+00:00",
-        "last_close_usdt": 44.68,
-        "last_bar_high_usdt": 44.81,
-        "last_bar_low_usdt": 44.46,
-        "ema20": 42.10049,
-        "ema50": 38.7495,
-        "rsi14": 68.25,
-        "atr14": 1.58621,
+        "bars": 486,
+        "last_closed_bar_open_utc": "2026-12-20T20:00:00+00:00",
+        "last_closed_bar_end_utc": "2026-12-20T23:59:59+00:00",
+        "last_close_usdt": 44.55,
+        "last_bar_high_usdt": 44.75,
+        "last_bar_low_usdt": 42.88,
+        "ema20": 43.12454,
+        "ema50": 39.94827,
+        "rsi14": 65.22,
+        "atr14": 1.35238,
         "recent20_high_usdt": 46.26,
-        "recent20_low_usdt": 32.77,
+        "recent20_low_usdt": 40.43,
         "trend": "up",
-        "age_minutes": 738.38
+        "age_minutes": 924.37
       }
     }
   },
@@ -61,12 +61,12 @@
     "options_max_pain"
   ],
   "provenance": {
-    "files_count": 42,
+    "files_count": 44,
     "last_four_archive_urls": [
-      "https://data.binance.vision/data/futures/um/daily/klines/SOXLUSDT/4h/SOXLUSDT-4h-2026-12-16.zip",
       "https://data.binance.vision/data/futures/um/daily/klines/SOXLUSDT/4h/SOXLUSDT-4h-2026-12-17.zip",
       "https://data.binance.vision/data/futures/um/daily/klines/SOXLUSDT/4h/SOXLUSDT-4h-2026-12-18.zip",
-      "https://data.binance.vision/data/futures/um/daily/klines/SOXLUSDT/4h/SOXLUSDT-4h-2026-12-19.zip"
+      "https://data.binance.vision/data/futures/um/daily/klines/SOXLUSDT/4h/SOXLUSDT-4h-2026-12-19.zip",
+      "https://data.binance.vision/data/futures/um/daily/klines/SOXLUSDT/4h/SOXLUSDT-4h-2026-12-20.zip"
     ]
   },
   "warnings": []
