@@ -3,7 +3,7 @@
   "exchange": "OKX",
   "symbol": "SOXL-USDT-SWAP",
   "market_type": "USDT-margined equity-linked perpetual SWAP, not Binance futures or SOXL ETF shares",
-  "generated_at_utc": "2026-12-20T21:58:07+00:00",
+  "generated_at_utc": "2026-12-21T01:37:11+00:00",
   "status": "live_verified_quotes",
   "source": {
     "api_base": "https://us.okx.com",
@@ -26,45 +26,45 @@
     "ctValCcy": "SOXL"
   },
   "market": {
-    "last_price_usdt": 43.88,
-    "mark_price_usdt": 43.89,
-    "bid_usdt": 43.88,
-    "ask_usdt": 43.89,
-    "spread_bps": 2.28,
-    "last_quote_time_utc": "2026-12-20T21:58:06+00:00",
-    "mark_quote_time_utc": "2026-12-20T21:58:07+00:00",
-    "last_quote_age_minutes": 0.02,
+    "last_price_usdt": 42.6,
+    "mark_price_usdt": 42.6,
+    "bid_usdt": 42.6,
+    "ask_usdt": 42.61,
+    "spread_bps": 2.35,
+    "last_quote_time_utc": "2026-12-21T01:37:09+00:00",
+    "mark_quote_time_utc": "2026-12-21T01:37:10+00:00",
+    "last_quote_age_minutes": 0.03,
     "mark_quote_age_minutes": 0.01,
     "high_24h": 44.74,
-    "low_24h": 43.6,
-    "base_volume_24h": 2821361.82,
-    "contracts_volume_24h": 2821361.82
+    "low_24h": 42.37,
+    "base_volume_24h": 4948147.85,
+    "contracts_volume_24h": 4948147.85
   },
   "derivatives": {
-    "oi_contracts": 1255637.19,
-    "oi_base_equivalent": 1255637.19,
-    "oi_usd": 55097359.897199996,
-    "oi_as_of_utc": "2026-12-20T21:58:07+00:00",
-    "oi_change_4h_pct": -1.282,
-    "oi_change_1d_pct": null,
+    "oi_contracts": 1221943.0799999998,
+    "oi_base_equivalent": 1221943.0799999998,
+    "oi_usd": 52066994.63879999,
+    "oi_as_of_utc": "2026-12-21T01:37:10+00:00",
+    "oi_change_4h_pct": null,
+    "oi_change_1d_pct": -9.918,
     "oi_change_diagnostics": {
       "4h": {
-        "reference_time_utc": "2026-12-20T18:00:04+00:00",
-        "reference_distance_minutes": 1.96,
-        "max_reference_distance_minutes": 20,
-        "reason_if_unavailable": null
-      },
-      "1d": {
-        "reference_time_utc": "2026-12-19T22:36:09+00:00",
-        "reference_distance_minutes": 38.04,
+        "reference_time_utc": "2026-12-20T21:58:07+00:00",
+        "reference_distance_minutes": 20.95,
         "max_reference_distance_minutes": 20,
         "reason_if_unavailable": "reference_outside_20m_tolerance"
+      },
+      "1d": {
+        "reference_time_utc": "2026-12-20T01:29:10+00:00",
+        "reference_distance_minutes": 8.0,
+        "max_reference_distance_minutes": 20,
+        "reason_if_unavailable": null
       }
     },
-    "funding_rate_pct": 0.0,
-    "funding_api_record_utc": "2026-12-20T21:57:03+00:00",
-    "funding_time_utc": "2026-12-21T00:00:00+00:00",
-    "next_funding_time_utc": "2026-12-21T08:00:00+00:00"
+    "funding_rate_pct": -0.075221,
+    "funding_api_record_utc": "2026-12-21T01:32:24+00:00",
+    "funding_time_utc": "2026-12-21T08:00:00+00:00",
+    "next_funding_time_utc": "2026-12-21T16:00:00+00:00"
   },
   "technical": {
     "4h": {
@@ -72,51 +72,47 @@
       "ohlc_source": "OKX trade candles, confirmed closes only",
       "bar_timezone": "UTC",
       "bar_count": 119,
-      "last_closed_bar_open_utc": "2026-12-20T16:00:00+00:00",
-      "last_closed_bar_end_utc": "2026-12-20T19:59:59+00:00",
-      "last_close": 44.39,
-      "ema20": 42.9699,
-      "ema50": 39.88231,
-      "rsi14": 64.63,
-      "atr14": 1.31137,
+      "last_closed_bar_open_utc": "2026-12-20T20:00:00+00:00",
+      "last_closed_bar_end_utc": "2026-12-20T23:59:59+00:00",
+      "last_close": 44.55,
+      "ema20": 43.1204,
+      "ema50": 40.07195,
+      "rsi14": 65.3,
+      "atr14": 1.34771,
       "bollinger20": {
-        "mid": 43.9465,
-        "upper": 46.51138,
-        "lower": 41.38162
+        "mid": 44.0415,
+        "upper": 46.54733,
+        "lower": 41.53567
       },
       "recent20_high": 46.32,
-      "recent20_low": 38.84,
+      "recent20_low": 40.43,
       "trend": "up",
-      "bar_age_minutes": 118.13
+      "bar_age_minutes": 97.19
     },
     "1d": {
       "timeframe": "1d",
       "ohlc_source": "OKX trade candles, confirmed closes only",
       "bar_timezone": "UTC",
       "bar_count": 119,
-      "last_closed_bar_open_utc": "2026-12-19T00:00:00+00:00",
-      "last_closed_bar_end_utc": "2026-12-19T23:59:59+00:00",
-      "last_close": 44.68,
-      "ema20": 38.68348,
-      "ema50": 50.38939,
-      "rsi14": 54.16,
-      "atr14": 6.259,
+      "last_closed_bar_open_utc": "2026-12-20T00:00:00+00:00",
+      "last_closed_bar_end_utc": "2026-12-20T23:59:59+00:00",
+      "last_close": 44.55,
+      "ema20": 39.24218,
+      "ema50": 50.18029,
+      "rsi14": 54.02,
+      "atr14": 5.94172,
       "bollinger20": {
-        "mid": 37.588,
-        "upper": 47.89429,
-        "lower": 27.28171
+        "mid": 37.7785,
+        "upper": 48.44534,
+        "lower": 27.11166
       },
       "recent20_high": 49.89,
       "recent20_low": 28.28,
       "trend": "mixed",
-      "bar_age_minutes": 1318.13
+      "bar_age_minutes": 97.19
     }
   },
   "oi_history": [
-    {
-      "ts_ms": 1797555753201,
-      "oi_usd": 53935276.16
-    },
     {
       "ts_ms": 1797578558037,
       "oi_usd": 54527953.91
@@ -172,6 +168,10 @@
     {
       "ts_ms": 1797803887326,
       "oi_usd": 55097359.9
+    },
+    {
+      "ts_ms": 1797817030525,
+      "oi_usd": 52066994.64
     }
   ],
   "warnings": [],
