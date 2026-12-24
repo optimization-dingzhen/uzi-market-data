@@ -3,7 +3,7 @@
   "exchange": "OKX",
   "symbol": "SOXL-USDT-SWAP",
   "market_type": "USDT-margined equity-linked perpetual SWAP, not Binance futures or SOXL ETF shares",
-  "generated_at_utc": "2026-12-23T21:40:02+00:00",
+  "generated_at_utc": "2026-12-24T01:59:32+00:00",
   "status": "live_verified_quotes",
   "source": {
     "api_base": "https://us.okx.com",
@@ -26,45 +26,45 @@
     "ctValCcy": "SOXL"
   },
   "market": {
-    "last_price_usdt": 40.26,
-    "mark_price_usdt": 40.24,
-    "bid_usdt": 40.25,
-    "ask_usdt": 40.26,
-    "spread_bps": 2.48,
-    "last_quote_time_utc": "2026-12-23T21:40:00+00:00",
-    "mark_quote_time_utc": "2026-12-23T21:40:01+00:00",
+    "last_price_usdt": 39.37,
+    "mark_price_usdt": 39.35,
+    "bid_usdt": 39.36,
+    "ask_usdt": 39.37,
+    "spread_bps": 2.54,
+    "last_quote_time_utc": "2026-12-24T01:59:31+00:00",
+    "mark_quote_time_utc": "2026-12-24T01:59:32+00:00",
     "last_quote_age_minutes": 0.02,
     "mark_quote_age_minutes": 0.01,
-    "high_24h": 40.53,
+    "high_24h": 40.77,
     "low_24h": 35.93,
-    "base_volume_24h": 21166069.88,
-    "contracts_volume_24h": 21166069.88
+    "base_volume_24h": 21272556.23,
+    "contracts_volume_24h": 21272556.23
   },
   "derivatives": {
-    "oi_contracts": 1166862.0799999998,
-    "oi_base_equivalent": 1166862.0799999998,
-    "oi_usd": 46942861.47839999,
-    "oi_as_of_utc": "2026-12-23T21:40:01+00:00",
-    "oi_change_4h_pct": null,
-    "oi_change_1d_pct": 2.792,
+    "oi_contracts": 1099739.46,
+    "oi_base_equivalent": 1099739.46,
+    "oi_usd": 43285745.1456,
+    "oi_as_of_utc": "2026-12-24T01:59:32+00:00",
+    "oi_change_4h_pct": -7.791,
+    "oi_change_1d_pct": 4.95,
     "oi_change_diagnostics": {
       "4h": {
-        "reference_time_utc": "2026-12-23T16:02:25+00:00",
-        "reference_distance_minutes": 97.6,
+        "reference_time_utc": "2026-12-23T21:40:01+00:00",
+        "reference_distance_minutes": 19.51,
         "max_reference_distance_minutes": 20,
-        "reason_if_unavailable": "reference_outside_20m_tolerance"
+        "reason_if_unavailable": null
       },
       "1d": {
-        "reference_time_utc": "2026-12-22T21:42:34+00:00",
-        "reference_distance_minutes": 2.54,
+        "reference_time_utc": "2026-12-23T01:49:09+00:00",
+        "reference_distance_minutes": 10.39,
         "max_reference_distance_minutes": 20,
         "reason_if_unavailable": null
       }
     },
     "funding_rate_pct": 0.0,
-    "funding_api_record_utc": "2026-12-23T21:34:04+00:00",
-    "funding_time_utc": "2026-12-24T00:00:00+00:00",
-    "next_funding_time_utc": "2026-12-24T08:00:00+00:00"
+    "funding_api_record_utc": "2026-12-24T01:58:15+00:00",
+    "funding_time_utc": "2026-12-24T08:00:00+00:00",
+    "next_funding_time_utc": "2026-12-24T16:00:00+00:00"
   },
   "technical": {
     "4h": {
@@ -72,55 +72,47 @@
       "ohlc_source": "OKX trade candles, confirmed closes only",
       "bar_timezone": "UTC",
       "bar_count": 119,
-      "last_closed_bar_open_utc": "2026-12-23T16:00:00+00:00",
-      "last_closed_bar_end_utc": "2026-12-23T19:59:59+00:00",
-      "last_close": 39.0,
-      "ema20": 39.85743,
-      "ema50": 39.88398,
-      "rsi14": 45.89,
-      "atr14": 1.93604,
+      "last_closed_bar_open_utc": "2026-12-23T20:00:00+00:00",
+      "last_closed_bar_end_utc": "2026-12-23T23:59:59+00:00",
+      "last_close": 40.18,
+      "ema20": 39.88815,
+      "ema50": 39.88798,
+      "rsi14": 50.01,
+      "atr14": 1.92843,
       "bollinger20": {
-        "mid": 40.9115,
-        "upper": 47.37721,
-        "lower": 34.44579
+        "mid": 40.7075,
+        "upper": 46.99268,
+        "lower": 34.42232
       },
       "recent20_high": 46.35,
       "recent20_low": 35.86,
-      "trend": "down",
-      "bar_age_minutes": 100.03
+      "trend": "up",
+      "bar_age_minutes": 119.55
     },
     "1d": {
       "timeframe": "1d",
       "ohlc_source": "OKX trade candles, confirmed closes only",
       "bar_timezone": "UTC",
       "bar_count": 119,
-      "last_closed_bar_open_utc": "2026-12-22T00:00:00+00:00",
-      "last_closed_bar_end_utc": "2026-12-22T23:59:59+00:00",
-      "last_close": 38.62,
-      "ema20": 39.57916,
-      "ema50": 49.56979,
-      "rsi14": 47.57,
-      "atr14": 6.04235,
+      "last_closed_bar_open_utc": "2026-12-23T00:00:00+00:00",
+      "last_closed_bar_end_utc": "2026-12-23T23:59:59+00:00",
+      "last_close": 40.18,
+      "ema20": 39.63639,
+      "ema50": 49.24144,
+      "rsi14": 49.3,
+      "atr14": 5.95639,
       "bollinger20": {
-        "mid": 37.6885,
-        "upper": 48.29357,
-        "lower": 27.08343
+        "mid": 37.316,
+        "upper": 46.97971,
+        "lower": 27.65229
       },
       "recent20_high": 49.89,
       "recent20_low": 28.28,
-      "trend": "down",
-      "bar_age_minutes": 1300.03
+      "trend": "mixed",
+      "bar_age_minutes": 119.55
     }
   },
   "oi_history": [
-    {
-      "ts_ms": 1797803887326,
-      "oi_usd": 55097359.9
-    },
-    {
-      "ts_ms": 1797817030525,
-      "oi_usd": 52066994.64
-    },
     {
       "ts_ms": 1797839847978,
       "oi_usd": 62449455.44
@@ -160,6 +152,10 @@
     {
       "ts_ms": 1798062001442,
       "oi_usd": 46942861.48
+    },
+    {
+      "ts_ms": 1798077572220,
+      "oi_usd": 43285745.15
     }
   ],
   "warnings": [],
